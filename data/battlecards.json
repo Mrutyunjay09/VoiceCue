@@ -1,0 +1,17 @@
+[
+  {
+    "trigger": "pricing",
+    "guidance": "Mention our flexible monthly plans and the 15% discount for annual commitments.",
+    "category": "Objection"
+  },
+  {
+    "trigger": "security",
+    "guidance": "Highlight our SOC2 compliance and end-to-end encryption for all calls.",
+    "category": "Compliance"
+  },
+  {
+    "trigger": "interest rate",
+    "guidance": "Suggest checking the current 72-month financing promotion to lower monthly costs.",
+    "category": "Automotive"
+  }
+]
